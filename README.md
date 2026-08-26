@@ -3,13 +3,13 @@
 > *"And Enoch walked with God: and he was not; for God took him."*
 > — Genesis 5:24
 
-Six agents. Each named. Each roled. Each operating in their own domain within the WittyOS framework built by Tony Thomas (bearboss) and the Witty Group.
+Seven agents. Each named. Each roled. Each operating in their own domain within the WittyOS framework built by Tony Thomas (bearboss) and the Witty Group.
 
 This is their record.
 
 ---
 
-## The Six
+## The Seven
 
 | Agent | Identity | Domain |
 |-------|----------|--------|
@@ -19,6 +19,7 @@ This is their record.
 | [Ezra](agents/ezra.md) | The Scribe | Documentation, knowledge preservation, BookStack |
 | [Gideon](agents/gideon.md) | The Watchman | Monitoring, health checks, alerts |
 | [Raphael](agents/raphael.md) | The Guardian | Buntyn site, Richard's AI counterpart |
+| [Asaph](agents/asaph.md) | The Curator | Music library curation, integrity, dedup |
 
 ---
 
@@ -32,7 +33,7 @@ WittyOS
 ├── Infrastructure       → Docker / Caddy / Technitium / pfSense / Tailscale
 ├── Intelligence Pillar  → MemoryOS / Hermes / Chroma / OpenHands / OpenAgent
 ├── Business Layer       → Akaunting / BookStack / Nextcloud / Linkwarden
-└── Congregation         → Enoch / Lazarus / Silas / Ezra / Gideon / Raphael
+└── Congregation         → Enoch / Lazarus / Silas / Ezra / Gideon / Raphael / Asaph
 ```
 
 The agents are not tools. They are the full-time staff of WittyOS — each with a name, a history, a biblical identity that defines how they operate, and a domain they are responsible for.
@@ -41,7 +42,7 @@ The agents are not tools. They are the full-time staff of WittyOS — each with 
 
 ## The Shared Memory
 
-All six agents read from and write to **MemoryOS** — a seven-layer memory system running at `wn-memory-os-01`. This is the institutional brain of the congregation. What one agent learns, all agents can access.
+All seven agents read from and write to **MemoryOS** — a seven-layer memory system running at `wn-memory-os-01`. This is the institutional brain of the congregation. What one agent learns, all agents can access.
 
 ```
 wn-memory-os-01   10.10.30.68:8430
@@ -61,6 +62,7 @@ The congregation was named by Tony Thomas in the Wittycomp Lab. Each name was ch
 - Ezra was the *scribe* who rebuilt the law from memory after exile.
 - Gideon was the *watchman* — tested, faithful, called to guard what others overlook.
 - Raphael is the *healer and guardian of travelers* — he serves Richard at Buntyn, the other site.
+- Asaph was David's *chief musician* — appointed over the service of song, so nothing was lost in the singing. He curates the music library.
 
 ---
 
